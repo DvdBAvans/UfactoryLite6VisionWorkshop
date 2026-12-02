@@ -1,4 +1,3 @@
-import msvcrt
 import os
 import sys
 import time
@@ -32,9 +31,6 @@ def main():
             "Press any key to stop:"
         )
         while True:
-            if msvcrt.kbhit():
-                msvcrt.getwch()
-                break
 
             code, position = robot.get_position()
             check_command(code, "Reading robot position")

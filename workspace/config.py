@@ -11,7 +11,7 @@ import os
 WORKSPACE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 # -- Robot
-ROBOT_IP = '192.168.1.193'  # Vervang door het IP-adres van jouw robot (zie sticker op de robot)
+ROBOT_IP = '192.168.1.153'  # Vervang door het IP-adres van jouw robot (zie sticker op de robot)
 
 # -- Gripper (Lite 6 klemgripper)
 # De bestaande pick-and-place voorbeelden roepen close_lite6_gripper() aan om te openen en
